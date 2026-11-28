@@ -1,0 +1,33 @@
+link,admitted,rb,tx_power_dbm,reason,cue_threshold_db
+due00:due01,True,3,5,All active links meet their thresholds,0.0
+due02:due03,True,0,15,All active links meet their thresholds,0.0
+due04:due05,True,2,5,All active links meet their thresholds,0.0
+due06:due07,True,1,10,All active links meet their thresholds,0.0
+due08:due09,True,2,5,All active links meet their thresholds,0.0
+due10:due11,True,0,20,All active links meet their thresholds,0.0
+due12:due13,True,1,10,All active links meet their thresholds,0.0
+due14:due15,True,3,5,All active links meet their thresholds,0.0
+due00:due01,True,3,0,All active links meet their thresholds,3.0
+due02:due03,True,0,15,All active links meet their thresholds,3.0
+due04:due05,True,2,5,All active links meet their thresholds,3.0
+due06:due07,True,1,10,All active links meet their thresholds,3.0
+due08:due09,True,3,5,All active links meet their thresholds,3.0
+due10:due11,True,0,10,All active links meet their thresholds,3.0
+due12:due13,True,3,10,All active links meet their thresholds,3.0
+due14:due15,True,2,0,All active links meet their thresholds,3.0
+due00:due01,True,0,0,All active links meet their thresholds,6.0
+due02:due03,True,0,10,All active links meet their thresholds,6.0
+due04:due05,True,3,10,All active links meet their thresholds,6.0
+due06:due07,True,1,5,All active links meet their thresholds,6.0
+due08:due09,True,2,0,All active links meet their thresholds,6.0
+due10:due11,True,0,10,All active links meet their thresholds,6.0
+due12:due13,True,3,10,All active links meet their thresholds,6.0
+due14:due15,True,1,5,All active links meet their thresholds,6.0
+due00:due01,True,0,0,All active links meet their thresholds,10.0
+due02:due03,True,0,0,All active links meet their thresholds,10.0
+due04:due05,True,3,5,All active links meet their thresholds,10.0
+due06:due07,True,1,0,All active links meet their thresholds,10.0
+due08:due09,True,1,0,All active links meet their thresholds,10.0
+due10:due11,True,3,5,All active links meet their thresholds,10.0
+due12:due13,True,2,0,All active links meet their thresholds,10.0
+due14:due15,False,,,No feasible candidate,10.0

@@ -1,0 +1,9 @@
+link,admitted,rb,tx_power_dbm,reason
+due00:due01,True,2,10.0,Protected cellular and active D2D thresholds satisfied
+due02:due03,True,1,10.0,Protected cellular and active D2D thresholds satisfied
+due04:due05,True,0,10.0,Protected cellular and active D2D thresholds satisfied
+due06:due07,True,0,10.0,Protected cellular and active D2D thresholds satisfied
+due08:due09,True,3,10.0,Protected cellular and active D2D thresholds satisfied
+due10:due11,True,3,10.0,Protected cellular and active D2D thresholds satisfied
+due12:due13,True,3,10.0,Protected cellular and active D2D thresholds satisfied
+due14:due15,True,1,10.0,Protected cellular and active D2D thresholds satisfied

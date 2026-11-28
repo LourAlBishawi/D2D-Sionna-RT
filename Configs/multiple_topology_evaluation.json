@@ -1,0 +1,209 @@
+{
+    "topology_seeds": [
+        43,
+        44,
+        45,
+        46,
+        47
+    ],
+    "random_allocation_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+    ],
+    "simulator_config": {
+        "num_rbs": 4,
+        "num_cues": 4,
+        "num_due_pairs": 8,
+        "cell_radius_m": 200.0,
+        "d2d_radius_m": 20.0,
+        "carrier_freq_GHz": 2.1,
+        "num_subcarriers": 12,
+        "subcarrier_spacing_kHz": 15,
+        "due_min_tx_power_dBm": 0,
+        "due_max_tx_power_dBm": 20,
+        "cue_max_tx_power_dBm": 23
+    },
+    "experiment_config": {
+        "initial_seed": 42,
+        "reference_temperature_k": 290.0,
+        "cue_tx_power_dbm": 10.0,
+        "due_power_levels_dbm": [
+            0,
+            5,
+            10,
+            15,
+            20
+        ],
+        "cue_sinr_threshold_db": 0.0,
+        "due_sinr_threshold_db": 0.0,
+        "initial_path_loss_model": "LogDistancePathLoss",
+        "initial_path_loss_exponent": 2.0
+    },
+    "greedy_pair_order": "Sorted D2D pair IDs",
+    "protection_rule": "Protect initially feasible cellular links",
+    "topologies": [
+        {
+            "seed": 43,
+            "topology_file": "Configs/topology_seed_43.json",
+            "channel_file": "Results/building_subcarrier_gains_seed_43.csv",
+            "protected_cellular_links": [
+                "cue00:mbs",
+                "cue01:mbs",
+                "cue02:mbs"
+            ],
+            "baseline_outage_links": [
+                "cue03:mbs"
+            ]
+        },
+        {
+            "seed": 44,
+            "topology_file": "Configs/topology_seed_44.json",
+            "channel_file": "Results/building_subcarrier_gains_seed_44.csv",
+            "protected_cellular_links": [
+                "cue01:mbs",
+                "cue02:mbs",
+                "cue03:mbs"
+            ],
+            "baseline_outage_links": [
+                "cue00:mbs"
+            ]
+        },
+        {
+            "seed": 45,
+            "topology_file": "Configs/topology_seed_45.json",
+            "channel_file": "Results/building_subcarrier_gains_seed_45.csv",
+            "protected_cellular_links": [
+                "cue00:mbs",
+                "cue02:mbs"
+            ],
+            "baseline_outage_links": [
+                "cue01:mbs",
+                "cue03:mbs"
+            ]
+        },
+        {
+            "seed": 46,
+            "topology_file": "Configs/topology_seed_46.json",
+            "channel_file": "Results/building_subcarrier_gains_seed_46.csv",
+            "protected_cellular_links": [
+                "cue00:mbs",
+                "cue02:mbs",
+                "cue03:mbs"
+            ],
+            "baseline_outage_links": [
+                "cue01:mbs"
+            ]
+        },
+        {
+            "seed": 47,
+            "topology_file": "Configs/topology_seed_47.json",
+            "channel_file": "Results/building_subcarrier_gains_seed_47.csv",
+            "protected_cellular_links": [
+                "cue01:mbs",
+                "cue02:mbs",
+                "cue03:mbs"
+            ],
+            "baseline_outage_links": [
+                "cue00:mbs"
+            ]
+        }
+    ]
+}

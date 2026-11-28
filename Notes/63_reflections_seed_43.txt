@@ -1,0 +1,20 @@
+Topology seed: 43
+Computing LoS and specular-reflection paths...
+
+Cellular links
+Link                 Geom. LoS    Valid paths
+---------------------------------------------
+cue00:mbs            True         4
+cue01:mbs            False        2
+cue02:mbs            False        1
+cue03:mbs            False        0
+
+Checked links: 108
+Blocked links with an indirect path found: 3
+Links with no path found: 51
+Raw paths saved to: /home/dministrator/D2D_Sionna_Project/Results/building_reflection_paths_seed_43.npz
+Summary saved to: /home/dministrator/D2D_Sionna_Project/Results/building_reflection_summary_seed_43.csv
+100,000-sample reflection run completed.
+Path-search convergence has not been established.
+
+Reflection exit code: 0

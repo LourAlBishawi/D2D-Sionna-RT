@@ -1,0 +1,38 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Repeated Random RB Allocation
+Fixed topology: seed 42
+Allocation seeds: 0 to 99
+D2D transmit power: 10 dBm per active pair
+All four cellular transmissions remain active.
+
+Completed trials: 10 / 100
+Completed trials: 20 / 100
+Completed trials: 30 / 100
+Completed trials: 40 / 100
+Completed trials: 50 / 100
+Completed trials: 60 / 100
+Completed trials: 70 / 100
+Completed trials: 80 / 100
+Completed trials: 90 / 100
+Completed trials: 100 / 100
+
+Metric                                  Mean       Std        Min        Max
+--------------------------------------------------------------------------------
+cellular_ideal_rate_mbps                  3.5511     1.8946     0.8559     8.5959
+d2d_ideal_rate_mbps                      13.9169     2.4480     8.1189    19.3533
+network_ideal_rate_mbps                  17.4681     2.7581     9.8253    23.6880
+total_cellular_outages                    1.7800     0.4163     1.0000     2.0000
+additional_cellular_outages               0.7800     0.4163     0.0000     1.0000
+cellular_outage_percent                  44.5000    10.4083    25.0000    50.0000
+d2d_outage_links                          0.0000     0.0000     0.0000     0.0000
+
+Unique allocation patterns: 100
+Trials without additional cellular outages: 22 / 100
+Saved baseline and reference allocation checks passed.
+Three CSV files and the experiment configuration were saved.
+Standard deviation describes allocation variability.
+Results apply to the fixed topology and channel table.
+
+Random trials exit code: 0

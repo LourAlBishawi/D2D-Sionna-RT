@@ -1,0 +1,18 @@
+Preparing view: overview
+Adding presentation-only details...
+Rendering with enlarged device markers...
+Saved: /home/dministrator/D2D_Sionna_Project/Figures/sionna_presentation_clear_overview.png
+Preparing view: cue01_to_mbs
+Computing cue01 -> mbs paths on original geometry...
+Adding presentation-only details...
+Rendering with enlarged device markers...
+Saved: /home/dministrator/D2D_Sionna_Project/Figures/sionna_presentation_clear_cue01_to_mbs.png
+Presentation rendering completed.
+Red: base station; cyan: cellular transmitters.
+Orange: D2D transmitters; green: D2D receivers.
+Device markers are enlarged for visibility.
+Ground, windows, doors and roof caps are visual decoration.
+Propagation paths were computed before adding decoration.
+Saved experiment results were not modified.
+
+Clear rendering exit code: 0

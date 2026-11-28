@@ -1,0 +1,9 @@
+link,admitted,rb,tx_power_dbm,reason
+due00:due01,True,3,5,All active links meet their thresholds
+due02:due03,True,0,15,All active links meet their thresholds
+due04:due05,True,2,5,All active links meet their thresholds
+due06:due07,True,1,10,All active links meet their thresholds
+due08:due09,True,2,5,All active links meet their thresholds
+due10:due11,True,0,20,All active links meet their thresholds
+due12:due13,True,1,10,All active links meet their thresholds
+due14:due15,True,3,5,All active links meet their thresholds

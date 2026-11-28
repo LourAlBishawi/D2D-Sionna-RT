@@ -1,0 +1,5 @@
+case,cellular_links,active_d2d_pairs,pre_existing_cellular_outages,total_cellular_outages,additional_cellular_outages,cellular_outage_percent,d2d_outage_links,cellular_ideal_rate_mbps,d2d_ideal_rate_mbps,network_ideal_rate_mbps,cue_threshold_db,due_threshold_db,protected_cellular_links,unscheduled_d2d_pairs
+GreedyThresholdSweep,4,8,1,1,0,25.0,0,2.189728342769294,19.142767163558194,21.332495506327486,0.0,0.0,3,0
+GreedyThresholdSweep,4,8,1,1,0,25.0,0,2.189728342769294,19.142767163558194,21.332495506327486,3.0,0.0,3,0
+GreedyThresholdSweep,4,8,1,1,0,25.0,0,2.189728342769294,19.142767163558194,21.332495506327486,6.0,0.0,3,0
+GreedyThresholdSweep,4,8,1,1,0,25.0,0,3.1900248700804945,19.23297065572022,22.422995525800715,10.0,0.0,3,0

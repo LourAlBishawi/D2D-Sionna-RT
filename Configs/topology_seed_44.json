@@ -1,0 +1,443 @@
+{
+    "mbs": {
+        "position": [
+            0.0,
+            0.0
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 46.0,
+            "antenna_height_m": 23.0,
+            "tx_antenna_gain_dBi": 17.5,
+            "rx_antenna_gain_dBi": 17.5,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 2.0,
+            "sinr_dB": -7.0,
+            "ix_margin_dB": 2.0,
+            "cable_loss_dB": 2.0,
+            "masthead_amplifier_gain_dB": 2.0
+        }
+    },
+    "cue00": {
+        "position": [
+            -123.58570887958221,
+            80.0340735244371
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 23,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "cue01": {
+        "position": [
+            54.408355174320576,
+            -64.08086028638142
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 23,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "cue02": {
+        "position": [
+            5.303116346241,
+            33.70114371564672
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 23,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "cue03": {
+        "position": [
+            13.948361802444655,
+            12.556601391729332
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 23,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due00": {
+        "position": [
+            79.30958189244485,
+            119.40903885448792
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due01": {
+        "position": [
+            95.92875241523898,
+            118.31027786734543
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due02": {
+        "position": [
+            -91.9220892356863,
+            88.04679961995647
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due03": {
+        "position": [
+            -96.03905609607442,
+            77.39323059745468
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due04": {
+        "position": [
+            164.2224726026121,
+            81.80400582204203
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due05": {
+        "position": [
+            159.263778306902,
+            77.30786506206229
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due06": {
+        "position": [
+            55.65685794518054,
+            26.21861963359999
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due07": {
+        "position": [
+            62.00349636035872,
+            24.543231024204438
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due08": {
+        "position": [
+            -138.9752179932418,
+            -139.52988202601668
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due09": {
+        "position": [
+            -126.85065126321985,
+            -136.81945395751669
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due10": {
+        "position": [
+            -189.5608191985296,
+            27.244710263994712
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due11": {
+        "position": [
+            -185.7352243246067,
+            36.66296760405457
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due12": {
+        "position": [
+            0.5673387499369219,
+            44.36065393578994
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due13": {
+        "position": [
+            -7.767817658822078,
+            28.322968819993218
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due14": {
+        "position": [
+            -35.833395550504015,
+            15.14294405460113
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    },
+    "due15": {
+        "position": [
+            -39.72833229239505,
+            -1.579731407484573
+        ],
+        "config": {
+            "num_PRB": 1,
+            "num_subcarriers": 12,
+            "subcarrier_spacing_kHz": 15,
+            "max_tx_power_dBm": 20,
+            "antenna_height_m": 1.5,
+            "tx_antenna_gain_dBi": 0.0,
+            "rx_antenna_gain_dBi": 0.0,
+            "thermal_noise_dBm": -121.42246214319505,
+            "noise_figure_dB": 7.0,
+            "sinr_dB": -10.0,
+            "ix_margin_dB": 3.0,
+            "control_channel_overhead_dB": 1.0,
+            "body_loss_dB": 3.0
+        }
+    }
+}

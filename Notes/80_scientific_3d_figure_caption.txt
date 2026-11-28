@@ -1,0 +1,37 @@
+Figure: Sionna RT propagation paths from CUE01 to the base station.
+
+The figure shows five propagation paths computed by Sionna RT
+for topology seed 42 at a carrier frequency of 2.10 GHz:
+one line-of-sight path, two single-reflection paths, and two
+double-reflection paths.
+
+The transmitter and receiver are both located at a height of
+1.5 m. Buildings B1, B2, and B3 have heights of 12, 15, and
+10 m, respectively. Diamonds identify reflection points,
+and arrows indicate propagation direction. The table reports
+the geometric length and propagation delay of each path.
+
+The scene contains three synthetic buildings. The propagation
+model includes line-of-sight and specular reflections up to
+depth two; diffraction, diffuse reflection, and refraction
+are disabled. No ground plane is included in the propagation
+model. The path search uses 100,000 samples per source;
+exhaustive path discovery has not been established.
+
+For visualization, building faces are transparent and shaded,
+device symbols are enlarged, and the vertical display scale
+is exaggerated by a factor of three. These display settings
+do not alter the simulated coordinates, path lengths, or delays.
+
+This figure illustrates a single cellular link. It does not
+show a complete D2D resource-block allocation or all interference
+links. The paths are computed by Sionna RT and plotted using
+Matplotlib.
+
+Figure files:
+Figures/sionna_scientific_cue01_paths.png
+Figures/sionna_scientific_cue01_paths.pdf
+
+Path data:
+Results/scientific_cue01_paths.csv
+Results/scientific_cue01_path_vertices.csv

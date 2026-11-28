@@ -1,0 +1,7 @@
+Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_threshold_sweep.pdf
+Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_threshold_sweep.png
+Source: Results/building_threshold_summary.csv
+Source: Results/building_threshold_links.csv
+Single-topology threshold sensitivity figure completed.
+
+Threshold plot exit code: 0

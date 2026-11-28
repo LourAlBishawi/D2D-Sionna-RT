@@ -1,0 +1,3 @@
+case,cellular_links,active_d2d_pairs,pre_existing_cellular_outages,total_cellular_outages,additional_cellular_outages,cellular_outage_percent,d2d_outage_links,cellular_ideal_rate_mbps,d2d_ideal_rate_mbps,network_ideal_rate_mbps
+CellularOnly,4,0,1,1,0,25.0,0,12.083900887098869,0,12.083900887098869
+RandomReuse,4,8,1,2,1,50.0,0,4.469521477013635,13.670000731472602,18.139522208486238

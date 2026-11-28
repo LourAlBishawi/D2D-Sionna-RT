@@ -1,0 +1,32 @@
+{
+    "topology_file": "Configs/topology_seed_42.json",
+    "channel_file": "Results/building_subcarrier_gains_100k.csv",
+    "cue_thresholds_db": [
+        0.0,
+        3.0,
+        6.0,
+        10.0
+    ],
+    "due_threshold_db": 0.0,
+    "due_power_levels_dbm": [
+        10.0
+    ],
+    "cue_tx_power_dbm": 10.0,
+    "pair_order": [
+        "due00:due01",
+        "due02:due03",
+        "due04:due05",
+        "due06:due07",
+        "due08:due09",
+        "due10:due11",
+        "due12:due13",
+        "due14:due15"
+    ],
+    "protected_cellular_links": [
+        "cue00:mbs",
+        "cue01:mbs",
+        "cue03:mbs"
+    ],
+    "sinr_metric": "Rate-equivalent SINR",
+    "scope": "One fixed topology and channel table"
+}

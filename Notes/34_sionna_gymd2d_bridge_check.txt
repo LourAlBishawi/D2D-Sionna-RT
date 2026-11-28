@@ -1,0 +1,25 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Sionna RT to GymD2D Integration Check
+Replaying the saved greedy allocation.
+
+Link             Original SINR   Sionna SINR   Difference(dB)
+-------------------------------------------------------------
+cue00:mbs             0.904227      0.904227       0.00000040
+cue01:mbs             2.603484      2.603483      -0.00000021
+cue02:mbs             0.004762      0.004761      -0.00000075
+cue03:mbs             0.131071      0.131070      -0.00000049
+due00:due01          11.560794     11.560793      -0.00000100
+due02:due03          13.277235     13.277233      -0.00000123
+due04:due05          38.284500     38.284501       0.00000103
+due06:due07          27.340755     27.340743      -0.00001156
+due08:due09          23.570725     23.570728       0.00000302
+due10:due11          23.228697     23.228700       0.00000233
+due12:due13          20.758780     20.758778      -0.00000271
+due14:due15          21.793194     21.793194       0.00000015
+
+Comparison saved to: /home/dministrator/D2D_Sionna_Project/Results/sionna_gymd2d_bridge_check.csv
+All saved-allocation integration checks passed.
+
+Integration exit code: 0

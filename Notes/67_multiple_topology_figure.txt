@@ -1,0 +1,8 @@
+Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/multiple_topology_comparison.pdf
+Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/multiple_topology_comparison.png
+Source: Results/MultipleTopologies/per_topology_comparison.csv
+Five topologies plotted.
+Random points represent within-topology means.
+Figure generation completed.
+
+Multiple-topology plot exit code: 0

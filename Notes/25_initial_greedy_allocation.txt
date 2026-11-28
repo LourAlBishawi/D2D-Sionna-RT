@@ -1,0 +1,25 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Case           Link           RB    SINR(dB)   Rate(Mbit/s) Outage
+-----------------------------------------------------------------
+GreedyReuse    cue00:mbs       0      0.9042     0.208439   False
+GreedyReuse    cue01:mbs       1      2.6035     0.269332   False
+GreedyReuse    cue02:mbs       2      0.0048     0.180142   False
+GreedyReuse    cue03:mbs       3      0.1311     0.183948   False
+GreedyReuse    due00:due01     3     11.5608     0.708798   False
+GreedyReuse    due02:due03     0     13.2772     0.805840   False
+GreedyReuse    due04:due05     2     38.2845     2.289249   False
+GreedyReuse    due06:due07     1     27.3408     1.635311   False
+GreedyReuse    due08:due09     2     23.5707     1.410543   False
+GreedyReuse    due10:due11     0     23.2287     1.390185   False
+GreedyReuse    due12:due13     1     20.7588     1.243437   False
+GreedyReuse    due14:due15     3     21.7932     1.304830   False
+
+Admitted D2D pairs: 8 / 8
+Unscheduled D2D pairs: 0
+Final active-link SINR constraints passed.
+Link results saved to: /home/dministrator/D2D_Sionna_Project/Results/initial_greedy.csv
+Admission decisions saved to: /home/dministrator/D2D_Sionna_Project/Results/initial_greedy_decisions.csv
+
+Greedy allocation exit code: 0

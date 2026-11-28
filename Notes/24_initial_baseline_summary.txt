@@ -1,0 +1,34 @@
+Initial Baseline Summary
+Single topology; one random resource allocation.
+
+Case: CellularOnly
+Link type: Cellular
+Active links: 4
+Links below threshold: 0
+Outage percentage: 0.00%
+Sum ideal Shannon rate: 15.479311 Mbit/s
+
+Case: CellularOnly
+Link type: D2D
+Active links: 0
+Links below threshold: 0
+Outage percentage: N/A
+Sum ideal Shannon rate: 0.000000 Mbit/s
+
+Case: RandomReuse
+Link type: Cellular
+Active links: 4
+Links below threshold: 3
+Outage percentage: 75.00%
+Sum ideal Shannon rate: 4.465443 Mbit/s
+
+Case: RandomReuse
+Link type: D2D
+Active links: 8
+Links below threshold: 0
+Outage percentage: 0.00%
+Sum ideal Shannon rate: 9.294396 Mbit/s
+
+Summary saved to: /home/dministrator/D2D_Sionna_Project/Results/initial_baseline_summary.csv
+
+Summary exit code: 0

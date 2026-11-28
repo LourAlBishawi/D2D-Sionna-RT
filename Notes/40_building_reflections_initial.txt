@@ -1,0 +1,19 @@
+Computing LoS and specular-reflection paths...
+
+Cellular links
+Link                 Direct LoS   Valid paths
+---------------------------------------------
+cue00:mbs            True         3
+cue01:mbs            True         5
+cue02:mbs            False        0
+cue03:mbs            True         7
+
+Checked links: 108
+Blocked links with an indirect path found: 20
+Links with no path found: 40
+Raw paths saved to: /home/dministrator/D2D_Sionna_Project/Results/building_reflection_paths_initial.npz
+Summary saved to: /home/dministrator/D2D_Sionna_Project/Results/building_reflection_summary_initial.csv
+Initial reflection run completed.
+Path-search convergence has not been established.
+
+Reflection run exit code: 0

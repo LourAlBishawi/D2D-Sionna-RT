@@ -1,0 +1,23 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Building Cellular-Only Baseline
+Fixed topology: seed 42
+No D2D transmissions; one cellular user per RB.
+SINR metric: rate-equivalent SINR.
+
+Link           RB   Eq. SINR(dB)   Rate(Mbit/s)   Outage
+--------------------------------------------------------
+cue00:mbs       0     71.666778       4.285294    False
+cue01:mbs       1     63.045978       3.769816    False
+cue02:mbs       2          -inf       0.000000     True
+cue03:mbs       3     67.377054       4.028791    False
+
+Cellular links: 4
+Links below threshold before D2D reuse: 1
+Sum ideal Shannon rate: 12.083901 Mbit/s
+Summary saved to: /home/dministrator/D2D_Sionna_Project/Results/building_cellular_baseline.csv
+Subcarrier details saved to: /home/dministrator/D2D_Sionna_Project/Results/building_cellular_subcarriers.csv
+Cellular-only baseline completed.
+
+Building baseline exit code: 0

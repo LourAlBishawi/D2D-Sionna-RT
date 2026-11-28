@@ -1,0 +1,24 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Building Cellular-Threshold Sweep
+Fixed topology: seed 42
+D2D power: 10 dBm
+D2D threshold: 0 dB
+Original sorted D2D processing order.
+
+CUE threshold  Protected  D2D admitted  New outages   CUE rate   D2D rate   Total rate
+-----------------------------------------------------------------------------------------------
+      0.0 dB         3             8            0   2.189728  19.142767    21.332496
+      3.0 dB         3             8            0   2.189728  19.142767    21.332496
+      6.0 dB         3             8            0   2.189728  19.142767    21.332496
+     10.0 dB         3             8            0   3.190025  19.233019    22.423044
+
+All rates are ideal Shannon rates in Mbit/s.
+The same cellular links were protected at every threshold.
+The pre-existing cellular outage remains included.
+0 dB reference comparison passed.
+All protection checks passed.
+Three CSV files and the experiment configuration were saved.
+
+Building threshold sweep exit code: 0

@@ -1,0 +1,20 @@
+Five-Topology Comparison
+Each topology receives equal weight.
+RandomReuse uses its 100-run mean within each topology.
+
+Method                 CUE rate   D2D rate  Network rate  CUE outage(%)  Constraints met(%)
+----------------------------------------------------------------------------------------------------
+CellularOnly             10.295949   0.000000    10.295949          30.00              100.00
+RandomReuse               2.997361  12.264977    15.262337          57.00               16.00
+GreedyFixed10dBm          2.616059  16.870378    19.486437          30.00              100.00
+GreedyVariablePower       1.238123  20.598239    21.836362          30.00              100.00
+
+Rates are ideal Shannon rates in Mbit/s.
+Constraints met: no additional cellular outages and no active D2D link below threshold.
+CellularOnly has no active D2D links.
+Total cellular outage includes pre-existing outages.
+Standard deviations describe variation across five topologies.
+Seed 42 remains a separate development case.
+Two summary CSV files were saved.
+
+Summary exit code: 0

@@ -1,0 +1,8 @@
+Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_trial_sensitivity.pdf
+Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_trial_sensitivity.png
+Random allocations plotted: 100
+Greedy processing orders plotted: 30
+No jitter was added to the outage counts.
+Figure generation completed.
+
+Sensitivity plot exit code: 0

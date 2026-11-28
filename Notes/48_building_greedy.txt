@@ -1,0 +1,37 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Building Greedy D2D Allocation
+Protected cellular links: cue00:mbs, cue01:mbs, cue03:mbs
+All four cellular transmissions remain active.
+
+Link           RB   Power(dBm)   Eq. SINR(dB)   Rate(Mbit/s) Outage
+------------------------------------------------------------------
+cue00:mbs       0         10.0     10.713299       0.661749  False
+cue01:mbs       1         10.0      1.457695       0.227221  False
+cue02:mbs       2         10.0          -inf       0.000000   True
+cue03:mbs       3         10.0      2.795065       0.276785  False
+due00:due01     2         20.0     42.878425       2.563916  False
+due02:due03     1         15.0     33.623168       2.010600  False
+due04:due05     0         20.0     82.311744       4.921807  False
+due06:due07     0         20.0     69.001114       4.125901  False
+due08:due09     3         15.0     22.786323       1.363865  False
+due10:due11     3         20.0     18.266644       1.096091  False
+due12:due13     3         20.0     62.873671       3.759513  False
+due14:due15     2         20.0     38.993029       2.331609  False
+
+Admitted D2D pairs: 8 / 8
+Unscheduled D2D pairs: 0
+Pre-existing cellular outages: 1
+Additional cellular outages: 0
+Total cellular outage percentage: 25.00%
+Cellular ideal rate: 1.165754 Mbit/s
+D2D ideal rate: 22.173302 Mbit/s
+Network ideal rate: 23.339057 Mbit/s
+
+Saved baseline comparison passed.
+Final protected-link constraints passed.
+Four result CSV files were saved.
+Single topology; fixed D2D processing order.
+
+Building greedy exit code: 0

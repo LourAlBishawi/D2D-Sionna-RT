@@ -1,0 +1,32 @@
+{
+    "scene_name": "Synthetic campus-inspired buildings",
+    "coordinate_units": "m",
+    "topology_file": "Configs/topology_seed_42.json",
+    "common_device_height_m": 1.5,
+    "buildings": [
+        {
+            "id": "B1",
+            "x_min": -90.0,
+            "x_max": -45.0,
+            "y_min": -95.0,
+            "y_max": 65.0,
+            "height_m": 12.0
+        },
+        {
+            "id": "B2",
+            "x_min": 5.0,
+            "x_max": 65.0,
+            "y_min": 55.0,
+            "y_max": 110.0,
+            "height_m": 15.0
+        },
+        {
+            "id": "B3",
+            "x_min": -35.0,
+            "x_max": 65.0,
+            "y_min": -120.0,
+            "y_max": -65.0,
+            "height_m": 10.0
+        }
+    ]
+}

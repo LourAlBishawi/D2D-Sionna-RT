@@ -1,0 +1,2 @@
+case,cellular_links,active_d2d_pairs,pre_existing_cellular_outages,total_cellular_outages,additional_cellular_outages,cellular_outage_percent,d2d_outage_links,cellular_ideal_rate_mbps,d2d_ideal_rate_mbps,network_ideal_rate_mbps,unscheduled_d2d_pairs
+GreedyReuse,4,8,1,1,0,25.0,0,1.1657543701633093,22.17330218897327,23.33905655913658,0

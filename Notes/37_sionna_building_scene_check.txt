@@ -1,0 +1,18 @@
+------------------------------------------------------------
+Synthetic Building Scene Check
+------------------------------------------------------------
+Backend: llvm_ad_mono_polarized
+Loaded buildings: 3
+Building: B1
+Radio material: campus_concrete
+Building: B2
+Radio material: campus_concrete
+Building: B3
+Radio material: campus_concrete
+
+Building meshes saved in: Scenes/Meshes
+Scene construction check passed.
+Transmitters and receivers have not been added yet.
+Propagation paths have not been computed yet.
+
+Scene construction exit code: 0

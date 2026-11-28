@@ -1,0 +1,12 @@
+Building Subcarrier Channel Export
+Transmitter-receiver links: 108
+Resource blocks: 4
+Subcarriers per resource block: 12
+Exported rows: 5184
+Links with no discovered path: 40
+Lowest offset: -352500.0 Hz
+Highest offset: 352500.0 Hz
+Results saved to: /home/dministrator/D2D_Sionna_Project/Results/building_subcarrier_gains_100k.csv
+Subcarrier export completed.
+
+Subcarrier export exit code: 0

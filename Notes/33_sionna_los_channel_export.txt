@@ -1,0 +1,10 @@
+Channel coefficient shape: (9, 1, 12, 1, 1)
+Delay shape: (9, 12, 1)
+Transmitters: 12
+Receivers: 9
+Exported links: 108
+Maximum path-loss error: 0.00001029 dB
+Channels saved to: /home/dministrator/D2D_Sionna_Project/Results/sionna_los_channels_seed_42.csv
+All exported LoS path losses passed the reference check.
+
+Channel export exit code: 0

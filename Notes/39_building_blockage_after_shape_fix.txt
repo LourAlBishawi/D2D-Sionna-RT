@@ -1,0 +1,27 @@
+Path-validity shape: (9, 12, 1)
+Normalized validity shape: (9, 12, 1)
+
+Desired-link visibility
+Link                 Sionna LoS   Blocking buildings
+----------------------------------------------------
+cue00:mbs            True         None
+cue01:mbs            True         None
+cue02:mbs            False        B3
+cue03:mbs            True         None
+due00:due01          True         None
+due02:due03          True         None
+due04:due05          True         None
+due06:due07          True         None
+due08:due09          True         None
+due10:due11          True         None
+due12:due13          True         None
+due14:due15          True         None
+
+Total checked links: 108
+Visible direct links: 48
+Blocked direct links: 60
+Geometry mismatches: 0
+Results saved to: /home/dministrator/D2D_Sionna_Project/Results/building_los_visibility.csv
+All direct-path visibility checks passed.
+
+Blockage check exit code: 0

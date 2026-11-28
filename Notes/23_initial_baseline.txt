@@ -1,0 +1,26 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Case           Link           RB    SINR(dB)   Rate(Mbit/s) Outage
+-----------------------------------------------------------------
+CellularOnly   cue00:mbs       0     72.0284     4.306918   False
+CellularOnly   cue01:mbs       1     62.5225     3.738517   False
+CellularOnly   cue02:mbs       2     57.7057     3.450498   False
+CellularOnly   cue03:mbs       3     66.6176     3.983377   False
+RandomReuse    cue00:mbs       0     -0.1459     0.175674    True
+RandomReuse    cue01:mbs       1     -1.3117     0.143735    True
+RandomReuse    cue02:mbs       2     -0.6009     0.162657    True
+RandomReuse    cue03:mbs       3     66.6176     3.983377   False
+RandomReuse    due00:due01     0     10.3017     0.639151   False
+RandomReuse    due02:due03     0     12.4992     0.761599   False
+RandomReuse    due04:due05     2     45.8418     2.741102   False
+RandomReuse    due06:due07     1     14.1781     0.857512   False
+RandomReuse    due08:due09     1     21.7242     1.300730   False
+RandomReuse    due10:due11     1      6.8601     0.458852   False
+RandomReuse    due12:due13     0     16.3293     0.982381   False
+RandomReuse    due14:due15     0     25.9624     1.553069   False
+
+Baseline consistency check passed.
+Results saved to: /home/dministrator/D2D_Sionna_Project/Results/initial_baseline.csv
+
+Baseline exit code: 0

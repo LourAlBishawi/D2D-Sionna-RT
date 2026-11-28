@@ -1,0 +1,6 @@
+Obtaining file:///home/dministrator/D2D_Sionna_Project/Code/gym-d2d
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Installing collected packages: gym_d2d
+  Running setup.py develop for gym_d2d
+Successfully installed gym_d2d-0.0.3

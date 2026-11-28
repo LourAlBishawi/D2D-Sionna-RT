@@ -1,0 +1,35 @@
+Random Allocation Feasibility Analysis
+Fixed topology; D2D power: 10 dBm.
+
+Random trials: 100
+Trials satisfying the protection constraints: 22
+
+Highest network-rate random trial:
+Allocation seed: 65
+Network ideal rate: 23.687957 Mbit/s
+Additional cellular outages: 1
+D2D outage links: 0
+
+Feasible random allocations:
+Mean network ideal rate: 18.980215 Mbit/s
+Best network ideal rate: 23.023899 Mbit/s
+Best feasible allocation seed: 73
+
+Method: GreedyFixed10dBm
+Active D2D pairs: 8
+Network ideal rate: 21.332496 Mbit/s
+AllRandom trials with higher network rate: 10 / 100
+FeasibleRandom trials with higher network rate: 5 / 22
+
+Method: GreedyVariablePower
+Active D2D pairs: 8
+Network ideal rate: 23.339057 Mbit/s
+AllRandom trials with higher network rate: 1 / 100
+FeasibleRandom trials with higher network rate: 0 / 22
+
+Two analysis CSV files were saved.
+FeasibleRandom is a filtered subset, not a separate algorithm.
+Variable-power Greedy uses a different power budget.
+These are empirical comparisons on one fixed topology.
+
+Analysis exit code: 0

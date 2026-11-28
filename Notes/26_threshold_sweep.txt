@@ -1,0 +1,79 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+Cellular SINR threshold: 0.0 dB
+Case           Link           RB    SINR(dB)   Rate(Mbit/s) Outage
+-----------------------------------------------------------------
+Greedy0dB      cue00:mbs       0      0.9042     0.208439   False
+Greedy0dB      cue01:mbs       1      2.6035     0.269332   False
+Greedy0dB      cue02:mbs       2      0.0048     0.180142   False
+Greedy0dB      cue03:mbs       3      0.1311     0.183948   False
+Greedy0dB      due00:due01     3     11.5608     0.708798   False
+Greedy0dB      due02:due03     0     13.2772     0.805840   False
+Greedy0dB      due04:due05     2     38.2845     2.289249   False
+Greedy0dB      due06:due07     1     27.3408     1.635311   False
+Greedy0dB      due08:due09     2     23.5707     1.410543   False
+Greedy0dB      due10:due11     0     23.2287     1.390185   False
+Greedy0dB      due12:due13     1     20.7588     1.243437   False
+Greedy0dB      due14:due15     3     21.7932     1.304830   False
+
+Cellular SINR threshold: 3.0 dB
+Case           Link           RB    SINR(dB)   Rate(Mbit/s) Outage
+-----------------------------------------------------------------
+Greedy3dB      cue00:mbs       0      3.5734     0.308220   False
+Greedy3dB      cue01:mbs       1      4.9523     0.368161   False
+Greedy3dB      cue02:mbs       2      3.1843     0.292278   False
+Greedy3dB      cue03:mbs       3      3.3462     0.298854   False
+Greedy3dB      due00:due01     3      5.3307     0.385486   False
+Greedy3dB      due02:due03     0     19.7740     1.185103   False
+Greedy3dB      due04:due05     2     40.3009     2.409806   False
+Greedy3dB      due06:due07     1     30.1160     1.801031   False
+Greedy3dB      due08:due09     3     15.9248     0.958770   False
+Greedy3dB      due10:due11     0     13.2287     0.803069   False
+Greedy3dB      due12:due13     3     21.9774     1.315775   False
+Greedy3dB      due14:due15     2     18.6505     1.118721   False
+
+Cellular SINR threshold: 6.0 dB
+Case           Link           RB    SINR(dB)   Rate(Mbit/s) Outage
+-----------------------------------------------------------------
+Greedy6dB      cue00:mbs       0      6.0007     0.416995   False
+Greedy6dB      cue01:mbs       1      6.5099     0.441610   False
+Greedy6dB      cue02:mbs       2      6.9671     0.464166   False
+Greedy6dB      cue03:mbs       3      6.2547     0.429207   False
+Greedy6dB      due00:due01     0      0.6087     0.198835   False
+Greedy6dB      due02:due03     0     14.5474     0.878816   False
+Greedy6dB      due04:due05     3     39.8152     2.380765   False
+Greedy6dB      due06:due07     1     16.4658     0.990362   False
+Greedy6dB      due08:due09     2     19.6609     1.178410   False
+Greedy6dB      due10:due11     0     16.3809     0.985401   False
+Greedy6dB      due12:due13     3     21.3121     1.276264   False
+Greedy6dB      due14:due15     1     21.3713     1.279779   False
+
+Cellular SINR threshold: 10.0 dB
+Case           Link           RB    SINR(dB)   Rate(Mbit/s) Outage
+-----------------------------------------------------------------
+Greedy10dB     cue00:mbs       0     10.1540     0.631085   False
+Greedy10dB     cue01:mbs       1     10.0750     0.626779   False
+Greedy10dB     cue02:mbs       2     11.5776     0.709737   False
+Greedy10dB     cue03:mbs       3     10.3530     0.641955   False
+Greedy10dB     due00:due01     0      1.6563     0.234210   False
+Greedy10dB     due02:due03     0      6.5215     0.442179   False
+Greedy10dB     due04:due05     3     35.7285     2.136445   False
+Greedy10dB     due06:due07     1     18.7789     1.126294   False
+Greedy10dB     due08:due09     1     18.5339     1.111845   False
+Greedy10dB     due10:due11     3     11.5159     0.706287   False
+Greedy10dB     due12:due13     2     12.1142     0.739852   False
+
+Threshold Sweep Summary
+CUE threshold   Admitted D2D   CUE rate   D2D rate   Network rate
+----------------------------------------------------------------
+       0.0 dB            8   0.841861  10.788194     11.630055
+       3.0 dB            8   1.267512   9.977762     11.245274
+       6.0 dB            8   1.751979   9.168631     10.920610
+      10.0 dB            7   2.609556   6.497113      9.106669
+
+All rates are ideal Shannon rates in Mbit/s.
+Threshold sweep completed. Three CSV files were saved.
+
+Threshold sweep exit code: 0

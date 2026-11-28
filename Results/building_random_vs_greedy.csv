@@ -1,0 +1,9 @@
+greedy_method,greedy_active_d2d_pairs,metric,greedy_value,random_group,random_trials,random_trials_strictly_above_greedy,percent_strictly_above_greedy
+GreedyFixed10dBm,8,d2d_ideal_rate_mbps,19.142767163558194,AllRandom,100,1,1.0
+GreedyFixed10dBm,8,d2d_ideal_rate_mbps,19.142767163558194,FeasibleRandom,22,0,0.0
+GreedyFixed10dBm,8,network_ideal_rate_mbps,21.332495506327486,AllRandom,100,10,10.0
+GreedyFixed10dBm,8,network_ideal_rate_mbps,21.332495506327486,FeasibleRandom,22,5,22.727272727272727
+GreedyVariablePower,8,d2d_ideal_rate_mbps,22.17330218897327,AllRandom,100,0,0.0
+GreedyVariablePower,8,d2d_ideal_rate_mbps,22.17330218897327,FeasibleRandom,22,0,0.0
+GreedyVariablePower,8,network_ideal_rate_mbps,23.33905655913658,AllRandom,100,1,1.0
+GreedyVariablePower,8,network_ideal_rate_mbps,23.33905655913658,FeasibleRandom,22,0,0.0

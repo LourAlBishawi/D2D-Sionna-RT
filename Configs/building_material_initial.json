@@ -1,0 +1,7 @@
+{
+    "material_name": "campus_concrete",
+    "itu_type": "concrete",
+    "thickness_m": 0.20,
+    "ground_plane_included": false,
+    "description": "Assumed material for a synthetic building scenario; not measured campus material."
+}

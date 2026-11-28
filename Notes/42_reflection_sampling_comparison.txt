@@ -1,0 +1,15 @@
+Reflection Sampling Comparison: 10k versus 100k
+Compared links: 108
+Links with changed path counts: 0
+Links with changed path availability: 0
+Maximum absolute path_power_difference_db: 0.00000021
+Maximum absolute carrier_gain_difference_db: 0.00080406
+
+Blocked cellular link: cue02:mbs
+10k paths: 0
+100k paths: 0
+Comparison saved to: /home/dministrator/D2D_Sionna_Project/Results/reflection_sampling_comparison.csv
+Zero-gain cases have blank dB-difference fields.
+This comparison does not prove exhaustive path discovery.
+
+Comparison exit code: 0

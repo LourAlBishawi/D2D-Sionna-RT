@@ -1,0 +1,17 @@
+link,admitted,rb,tx_power_dbm,reason,case,topology_seed
+due00:due01,True,0,10.0,Protected cellular and active D2D thresholds satisfied,GreedyFixed10dBm,44
+due02:due03,True,1,10.0,Protected cellular and active D2D thresholds satisfied,GreedyFixed10dBm,44
+due04:due05,True,2,10.0,Protected cellular and active D2D thresholds satisfied,GreedyFixed10dBm,44
+due06:due07,True,3,10.0,Protected cellular and active D2D thresholds satisfied,GreedyFixed10dBm,44
+due08:due09,True,2,10.0,Protected cellular and active D2D thresholds satisfied,GreedyFixed10dBm,44
+due10:due11,True,3,10.0,Protected cellular and active D2D thresholds satisfied,GreedyFixed10dBm,44
+due12:due13,True,0,10.0,Protected cellular and active D2D thresholds satisfied,GreedyFixed10dBm,44
+due14:due15,True,3,10.0,Protected cellular and active D2D thresholds satisfied,GreedyFixed10dBm,44
+due00:due01,True,0,20,Protected cellular and active D2D thresholds satisfied,GreedyVariablePower,44
+due02:due03,True,1,20,Protected cellular and active D2D thresholds satisfied,GreedyVariablePower,44
+due04:due05,True,2,20,Protected cellular and active D2D thresholds satisfied,GreedyVariablePower,44
+due06:due07,True,3,15,Protected cellular and active D2D thresholds satisfied,GreedyVariablePower,44
+due08:due09,True,2,20,Protected cellular and active D2D thresholds satisfied,GreedyVariablePower,44
+due10:due11,True,3,20,Protected cellular and active D2D thresholds satisfied,GreedyVariablePower,44
+due12:due13,True,0,20,Protected cellular and active D2D thresholds satisfied,GreedyVariablePower,44
+due14:due15,True,1,0,Protected cellular and active D2D thresholds satisfied,GreedyVariablePower,44

@@ -1,0 +1,5 @@
+case,link,rb,tx_power_dbm,bandwidth_hz,positive_gain_subcarriers,rate_equivalent_sinr_db,ideal_rate_mbps,sinr_threshold_db,sinr_outage
+BuildingCellularOnly,cue00:mbs,0,10.0,180000,12,71.66677843067723,4.285293942992502,0.0,False
+BuildingCellularOnly,cue01:mbs,1,10.0,180000,12,63.04597758326915,3.769815804443236,0.0,False
+BuildingCellularOnly,cue02:mbs,2,10.0,180000,0,-inf,0.0,0.0,True
+BuildingCellularOnly,cue03:mbs,3,10.0,180000,12,67.37705361129844,4.028791139663131,0.0,False

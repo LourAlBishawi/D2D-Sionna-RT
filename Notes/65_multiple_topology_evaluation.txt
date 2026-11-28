@@ -1,0 +1,56 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+Processing topology seed 43...
+Completed 100 random allocations.
+Baseline cellular outages: 1 / 4
+Protected cellular links: 3
+Random mean network rate: 15.018889 Mbit/s
+GreedyFixed10dBm: D2D admitted=8, additional CUE outages=0, network rate=18.319148 Mbit/s
+GreedyVariablePower: D2D admitted=8, additional CUE outages=0, network rate=22.721265 Mbit/s
+Results saved in: /home/dministrator/D2D_Sionna_Project/Results/MultipleTopologies/seed_43
+
+Processing topology seed 44...
+Completed 100 random allocations.
+Baseline cellular outages: 1 / 4
+Protected cellular links: 3
+Random mean network rate: 15.686136 Mbit/s
+GreedyFixed10dBm: D2D admitted=8, additional CUE outages=0, network rate=23.225437 Mbit/s
+GreedyVariablePower: D2D admitted=8, additional CUE outages=0, network rate=22.162586 Mbit/s
+Results saved in: /home/dministrator/D2D_Sionna_Project/Results/MultipleTopologies/seed_44
+
+Processing topology seed 45...
+Completed 100 random allocations.
+Baseline cellular outages: 2 / 4
+Protected cellular links: 2
+Random mean network rate: 15.880547 Mbit/s
+GreedyFixed10dBm: D2D admitted=8, additional CUE outages=0, network rate=17.682946 Mbit/s
+GreedyVariablePower: D2D admitted=8, additional CUE outages=0, network rate=21.400395 Mbit/s
+Results saved in: /home/dministrator/D2D_Sionna_Project/Results/MultipleTopologies/seed_45
+
+Processing topology seed 46...
+Completed 100 random allocations.
+Baseline cellular outages: 1 / 4
+Protected cellular links: 3
+Random mean network rate: 15.419045 Mbit/s
+GreedyFixed10dBm: D2D admitted=8, additional CUE outages=0, network rate=19.328905 Mbit/s
+GreedyVariablePower: D2D admitted=8, additional CUE outages=0, network rate=20.514543 Mbit/s
+Results saved in: /home/dministrator/D2D_Sionna_Project/Results/MultipleTopologies/seed_46
+
+Processing topology seed 47...
+Completed 100 random allocations.
+Baseline cellular outages: 1 / 4
+Protected cellular links: 3
+Random mean network rate: 14.307068 Mbit/s
+GreedyFixed10dBm: D2D admitted=8, additional CUE outages=0, network rate=18.875748 Mbit/s
+GreedyVariablePower: D2D admitted=8, additional CUE outages=0, network rate=22.383022 Mbit/s
+Results saved in: /home/dministrator/D2D_Sionna_Project/Results/MultipleTopologies/seed_47
+
+Five-topology evaluation completed.
+All channel-table and protection checks passed.
+Each topology has its own baseline and protected cellular set.
+Random allocation trials are nested within each topology.
+All rates are ideal Shannon rates in Mbit/s.
+
+Multiple-topology evaluation exit code: 0

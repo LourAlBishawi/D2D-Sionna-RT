@@ -1,0 +1,27 @@
+{
+    "scenario_name": "Campus-inspired D2D resource allocation",
+    "scenario_type": "Synthetic simulation",
+    "simulator": {
+        "num_rbs": 4,
+        "num_cues": 4,
+        "num_due_pairs": 8,
+        "cell_radius_m": 200.0,
+        "d2d_radius_m": 20.0,
+        "carrier_freq_GHz": 2.1,
+        "num_subcarriers": 12,
+        "subcarrier_spacing_kHz": 15,
+        "due_min_tx_power_dBm": 0,
+        "due_max_tx_power_dBm": 20,
+        "cue_max_tx_power_dBm": 23
+    },
+    "experiment": {
+        "initial_seed": 42,
+        "reference_temperature_k": 290.0,
+        "cue_tx_power_dbm": 10.0,
+        "due_power_levels_dbm": [0, 5, 10, 15, 20],
+        "cue_sinr_threshold_db": 0.0,
+        "due_sinr_threshold_db": 0.0,
+        "initial_path_loss_model": "LogDistancePathLoss",
+        "initial_path_loss_exponent": 2.0
+    }
+}

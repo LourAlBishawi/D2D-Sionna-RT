@@ -1,0 +1,12 @@
+------------------------------------------------------------
+Bandwidth-Based Noise Model
+------------------------------------------------------------
+Reference temperature: 290 K
+Resource-block bandwidth: 180000 Hz
+Thermal noise: -121.4225 dBm
+Receiver noise with NF = 2 dB: -119.4225 dBm
+Receiver noise with NF = 7 dB: -114.4225 dBm
+Noise increase for doubled bandwidth: 3.0103 dB
+Noise model check passed.
+
+Noise model exit code: 0

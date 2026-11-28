@@ -1,0 +1,55 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Greedy Processing-Order Sensitivity
+Fixed topology: seed 42
+D2D power: 10 dBm
+Trial 0: original sorted order
+Trials 1-29: shuffled orders using seeds 0-28
+
+Trial  0: admitted=8, D2D=19.142767, network=21.332496
+Trial  1: admitted=8, D2D=18.889316, network=22.097733
+Trial  2: admitted=8, D2D=18.770756, network=22.306000
+Trial  3: admitted=8, D2D=18.316365, network=21.581891
+Trial  4: admitted=8, D2D=18.153008, network=21.095306
+Trial  5: admitted=8, D2D=17.608223, network=20.626651
+Trial  6: admitted=8, D2D=18.789073, network=22.339042
+Trial  7: admitted=8, D2D=19.233019, network=22.423044
+Trial  8: admitted=8, D2D=18.334683, network=21.614933
+Trial  9: admitted=8, D2D=18.622953, network=20.676261
+Trial 10: admitted=8, D2D=19.142767, network=21.332496
+Trial 11: admitted=8, D2D=18.889316, network=22.097733
+Trial 12: admitted=8, D2D=18.373253, network=21.055568
+Trial 13: admitted=8, D2D=19.084679, network=21.933382
+Trial 14: admitted=8, D2D=19.760348, network=22.211788
+Trial 15: admitted=8, D2D=19.760348, network=22.211788
+Trial 16: admitted=8, D2D=16.144827, network=19.097133
+Trial 17: admitted=8, D2D=18.832852, network=21.896830
+Trial 18: admitted=8, D2D=19.084679, network=21.933382
+Trial 19: admitted=8, D2D=18.017919, network=20.956069
+Trial 20: admitted=8, D2D=16.664277, network=22.391148
+Trial 21: admitted=8, D2D=19.084679, network=21.933382
+Trial 22: admitted=8, D2D=20.631891, network=23.579741
+Trial 23: admitted=8, D2D=20.143776, network=22.719940
+Trial 24: admitted=8, D2D=18.789073, network=22.339042
+Trial 25: admitted=8, D2D=17.559913, network=19.980065
+Trial 26: admitted=8, D2D=18.316365, network=21.581891
+Trial 27: admitted=8, D2D=18.334683, network=21.614933
+Trial 28: admitted=8, D2D=18.782016, network=21.742723
+Trial 29: admitted=8, D2D=18.479563, network=21.161817
+
+Metric                                  Mean       Std        Min        Max
+--------------------------------------------------------------------------------
+active_d2d_pairs                          8.0000     0.0000     8.0000     8.0000
+cellular_ideal_rate_mbps                  3.0042     0.6529     2.0533     5.7269
+d2d_ideal_rate_mbps                      18.6579     0.9078    16.1448    20.6319
+network_ideal_rate_mbps                  21.6621     0.8636    19.0971    23.5797
+
+Unique processing orders: 30
+Original-order reference check passed.
+Protection constraints passed in every trial.
+Four CSV files were saved.
+Descriptive order sensitivity on one fixed topology.
+No exhaustive search or global optimality claim.
+
+Order trials exit code: 0

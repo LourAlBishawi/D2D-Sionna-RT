@@ -1,0 +1,13 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Case       Link                SINR(dB)   Rate(Mbit/s)   Outage
+----------------------------------------------------------------
+Separate   cue00:mbs           57.9000     3.462114    False
+Separate   due00:due01         18.5000     1.109845    False
+Shared     cue00:mbs           -0.0000     0.180000     True
+Shared     due00:due01         -0.0609     0.178185     True
+
+Results saved to: /home/dministrator/D2D_Sionna_Project/Results/radio_metrics_validation.csv
+
+Integration exit code: 0

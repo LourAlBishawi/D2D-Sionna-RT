@@ -1,0 +1,25 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+------------------------------------------------------------
+Initial Network Topology
+------------------------------------------------------------
+Random seed: 42
+Total devices: 21
+
+D2D pair             Distance (m)
+---------------------------------
+due00:due01           14.2177
+due02:due03           14.7640
+due04:due05            1.6123
+due06:due07            7.8862
+due08:due09            6.2199
+due10:due11           17.0849
+due12:due13           15.7292
+due14:due15            4.2813
+
+Topology checks passed.
+Device configuration saved to: /home/dministrator/D2D_Sionna_Project/Configs/topology_seed_42.json
+Device positions saved to: /home/dministrator/D2D_Sionna_Project/Results/topology_seed_42.csv
+
+Topology exit code: 0

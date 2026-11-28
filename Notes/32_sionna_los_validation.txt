@@ -1,0 +1,14 @@
+Sionna RT Free-Space LoS Check
+Backend: llvm_ad_mono_polarized
+Carrier frequency: 2.10 GHz
+
+Distance(m)   RT loss(dB)   Reference(dB)   RT delay(ns)
+--------------------------------------------------------
+       20.0     64.912768       64.912769      66.712815
+       40.0     70.933368       70.933369     133.425630
+      100.0     78.892169       78.892169     333.564088
+
+Results saved to: /home/dministrator/D2D_Sionna_Project/Results/sionna_los_validation.csv
+All LoS reference checks passed.
+
+LoS validation exit code: 0

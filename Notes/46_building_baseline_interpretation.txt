@@ -1,0 +1,33 @@
+Building Cellular-Only Baseline Interpretation
+
+Topology: seed 42
+Channel source: building_subcarrier_gains_100k.csv
+Metric: rate-equivalent SINR
+Cellular SINR threshold: 0 dB
+
+Observed baseline:
+- Cellular links: 4
+- Links below threshold: 1
+- Cellular outage fraction: 25%
+- Total ideal Shannon rate: 12.083901 Mbit/s
+- Pre-existing outage: cue02:mbs
+- Initially feasible links: cue00:mbs, cue01:mbs, cue03:mbs
+
+Interpretation:
+No propagation path was discovered for cue02:mbs under the
+current scene and solver settings. Its exported channel gain
+is zero, giving zero ideal rate and negative-infinity SINR in dB.
+This is a model result, not proof of physical disconnection.
+
+Policy for the next D2D experiments:
+Protect the cellular links that meet the baseline threshold.
+Keep all four cellular users in the reported outage denominator.
+Retain all four cellular transmissions when calculating interference.
+Report pre-existing outages separately from additional outages.
+The requirement that all four cellular links meet the threshold
+is infeasible for this fixed channel table, even without D2D.
+
+Limitations:
+Single synthetic topology.
+Ideal Shannon rates, not measured throughput.
+Path-search completeness has not been established.

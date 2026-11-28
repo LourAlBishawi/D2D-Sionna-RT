@@ -1,0 +1,23 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Additional Building-Scene Topologies
+Seeds: 43, 44, 45, 46, 47
+Whole layouts are resampled until geometry is valid.
+No coverage or rate-based selection is performed.
+
+Seed   Attempts   Devices   Min D2D(m)   Max D2D(m)
+---------------------------------------------------
+  43          1        21       4.4236      18.5007
+  44          1        21       6.5640      18.0744
+  45          3        21       4.7638      18.7931
+  46          5        21       4.3852      18.1982
+  47          5        21       6.5969      18.4504
+
+Five topology JSON files and five position CSV files saved.
+Generation settings saved to: /home/dministrator/D2D_Sionna_Project/Configs/multiple_topologies.json
+All geometry checks passed.
+Seed-42 files were retained.
+Propagation channels have not been computed for these layouts.
+
+Topology generation exit code: 0

@@ -1,0 +1,52 @@
+
+Cellular threshold: 0.0 dB
+Link             Admitted   RB   Power(dBm)
+--------------------------------------------
+due00:due01       True        2         10.0
+due02:due03       True        1         10.0
+due04:due05       True        0         10.0
+due06:due07       True        0         10.0
+due08:due09       True        3         10.0
+due10:due11       True        3         10.0
+due12:due13       True        3         10.0
+due14:due15       True        1         10.0
+Minimum protected cellular SINR: 6.078941 dB
+
+Cellular threshold: 3.0 dB
+Link             Admitted   RB   Power(dBm)
+--------------------------------------------
+due00:due01       True        2         10.0
+due02:due03       True        1         10.0
+due04:due05       True        0         10.0
+due06:due07       True        0         10.0
+due08:due09       True        3         10.0
+due10:due11       True        3         10.0
+due12:due13       True        3         10.0
+due14:due15       True        1         10.0
+Minimum protected cellular SINR: 6.078941 dB
+
+Cellular threshold: 6.0 dB
+Link             Admitted   RB   Power(dBm)
+--------------------------------------------
+due00:due01       True        2         10.0
+due02:due03       True        1         10.0
+due04:due05       True        0         10.0
+due06:due07       True        0         10.0
+due08:due09       True        3         10.0
+due10:due11       True        3         10.0
+due12:due13       True        3         10.0
+due14:due15       True        1         10.0
+Minimum protected cellular SINR: 6.078941 dB
+
+Cellular threshold: 10.0 dB
+Link             Admitted   RB   Power(dBm)
+--------------------------------------------
+due00:due01       True        2         10.0
+due02:due03       True        0         10.0
+due04:due05       True        0         10.0
+due06:due07       True        0         10.0
+due08:due09       True        2         10.0
+due10:due11       True        1         10.0
+due12:due13       True        3         10.0
+due14:due15       True        3         10.0
+Minimum protected cellular SINR: 14.836224 dB

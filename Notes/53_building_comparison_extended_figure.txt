@@ -1,0 +1,7 @@
+Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_allocation_comparison_extended.pdf
+Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_allocation_comparison_extended.png
+Source: Results/building_allocation_comparison_extended.csv
+Single-topology comparison; no confidence intervals.
+Figure generation completed.
+
+Extended plot exit code: 0

@@ -1,0 +1,106 @@
+{
+    "seeds": [
+        43,
+        44,
+        45,
+        46,
+        47
+    ],
+    "simulator_config": {
+        "num_rbs": 4,
+        "num_cues": 4,
+        "num_due_pairs": 8,
+        "cell_radius_m": 200.0,
+        "d2d_radius_m": 20.0,
+        "carrier_freq_GHz": 2.1,
+        "num_subcarriers": 12,
+        "subcarrier_spacing_kHz": 15,
+        "due_min_tx_power_dBm": 0,
+        "due_max_tx_power_dBm": 20,
+        "cue_max_tx_power_dBm": 23
+    },
+    "reference_temperature_k": 290.0,
+    "common_device_height_m": 1.5,
+    "buildings": [
+        {
+            "id": "B1",
+            "x_min": -90.0,
+            "x_max": -45.0,
+            "y_min": -95.0,
+            "y_max": 65.0,
+            "height_m": 12.0
+        },
+        {
+            "id": "B2",
+            "x_min": 5.0,
+            "x_max": 65.0,
+            "y_min": 55.0,
+            "y_max": 110.0,
+            "height_m": 15.0
+        },
+        {
+            "id": "B3",
+            "x_min": -35.0,
+            "x_max": 65.0,
+            "y_min": -120.0,
+            "y_max": -65.0,
+            "height_m": 10.0
+        }
+    ],
+    "sampling_rule": "Original GymD2D placement generator, conditioned on all devices being outside buildings and inside the study area",
+    "selection_uses_channel_or_rate_results": false,
+    "maximum_attempts_per_seed": 100000,
+    "topologies": [
+        {
+            "seed": 43,
+            "attempts": 1,
+            "rejected_layouts_by_first_failure": {},
+            "topology_file": "Configs/topology_seed_43.json",
+            "positions_file": "Results/topology_seed_43.csv",
+            "minimum_d2d_distance_m": 4.423561535907541,
+            "maximum_d2d_distance_m": 18.50068111499517
+        },
+        {
+            "seed": 44,
+            "attempts": 1,
+            "rejected_layouts_by_first_failure": {},
+            "topology_file": "Configs/topology_seed_44.json",
+            "positions_file": "Results/topology_seed_44.csv",
+            "minimum_d2d_distance_m": 6.564049524912782,
+            "maximum_d2d_distance_m": 18.074351336408288
+        },
+        {
+            "seed": 45,
+            "attempts": 3,
+            "rejected_layouts_by_first_failure": {
+                "Device inside or on a building": 2
+            },
+            "topology_file": "Configs/topology_seed_45.json",
+            "positions_file": "Results/topology_seed_45.csv",
+            "minimum_d2d_distance_m": 4.763779590249661,
+            "maximum_d2d_distance_m": 18.79305934071957
+        },
+        {
+            "seed": 46,
+            "attempts": 5,
+            "rejected_layouts_by_first_failure": {
+                "Device inside or on a building": 4
+            },
+            "topology_file": "Configs/topology_seed_46.json",
+            "positions_file": "Results/topology_seed_46.csv",
+            "minimum_d2d_distance_m": 4.385239387990159,
+            "maximum_d2d_distance_m": 18.19819373104137
+        },
+        {
+            "seed": 47,
+            "attempts": 5,
+            "rejected_layouts_by_first_failure": {
+                "Device inside or on a building": 4
+            },
+            "topology_file": "Configs/topology_seed_47.json",
+            "positions_file": "Results/topology_seed_47.csv",
+            "minimum_d2d_distance_m": 6.59693941299896,
+            "maximum_d2d_distance_m": 18.450423630103334
+        }
+    ]
+}

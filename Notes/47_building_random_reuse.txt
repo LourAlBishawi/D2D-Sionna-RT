@@ -1,0 +1,38 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Building Random D2D Reuse
+Allocation seed: 42
+D2D transmit power per RB: 10.0 dBm
+All four cellular transmissions remain active.
+
+Link           RB   Eq. SINR(dB)   Rate(Mbit/s)   Outage
+--------------------------------------------------------
+cue00:mbs       0     -1.951762       0.128149     True
+cue01:mbs       1      3.678034       0.312581    False
+cue02:mbs       2          -inf       0.000000     True
+cue03:mbs       3     67.377054       4.028791    False
+due00:due01     0     16.258531       0.978248    False
+due02:due03     0      9.732020       0.608172    False
+due04:due05     2     72.312626       4.323912    False
+due06:due07     1     14.676887       0.886299    False
+due08:due09     1     25.234736       1.509680    False
+due10:due11     1      6.433827       0.437899    False
+due12:due13     0     52.479561       3.138001    False
+due14:due15     0     29.893961       1.787767    False
+
+Active D2D pairs: 8
+Pre-existing cellular outages: 1
+Additional cellular outages: 1
+Total cellular outage percentage: 50.00%
+D2D links below threshold: 0
+Cellular ideal rate: 4.469521 Mbit/s
+D2D ideal rate: 13.669979 Mbit/s
+Network ideal rate: 18.139500 Mbit/s
+
+Saved cellular baseline comparison passed.
+Cellular rate consistency check passed.
+Three result CSV files were saved.
+Single topology; one random allocation.
+
+Random reuse exit code: 0

@@ -1,0 +1,17 @@
+------------------------------------------------------------
+Sionna RT CPU Runtime Check
+------------------------------------------------------------
+Python executable: /home/dministrator/D2D_Sionna_Project/.venv-sionna-rt/bin/python
+sionna-rt: 2.2.0
+mitsuba: 3.9.1
+drjit: 1.5.0
+numpy: 2.5.5
+LLVM backend available: 1
+CPU computation result: [2.0, 5.0, 10.0]
+CPU computation passed.
+Sionna RT module: /home/dministrator/D2D_Sionna_Project/.venv-sionna-rt/lib/python3.12/site-packages/sionna/rt/__init__.py
+Active Mitsuba variant: llvm_ad_mono_polarized
+Sionna RT import passed.
+CPU runtime check completed successfully.
+
+CPU runtime exit code: 0

@@ -1,0 +1,5 @@
+case,link_type,active_links,outage_links,outage_percent,sum_ideal_rate_mbps
+CellularOnly,Cellular,4,0,0.0,15.47931067358137
+CellularOnly,D2D,0,0,,0.0
+RandomReuse,Cellular,4,3,75.0,4.465442532200883
+RandomReuse,D2D,8,0,0.0,9.294396101646338

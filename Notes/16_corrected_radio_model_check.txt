@@ -1,0 +1,46 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+------------------------------------------------------------
+Case 1: Separate resource blocks
+------------------------------------------------------------
+Link: cue00 -> mbs
+Resource block: 0
+Received signal: -58.5000 dBm
+Noise including noise figure: -116.4000 dBm
+Corrected SINR: 57.9000 dB
+Reference SINR: 57.9000 dB
+Difference: 0.0000 dB
+
+Link: due00 -> due01
+Resource block: 1
+Received signal: -79.0000 dBm
+Noise including noise figure: -97.5000 dBm
+Corrected SINR: 18.5000 dB
+Reference SINR: 18.5000 dB
+Difference: 0.0000 dB
+
+
+------------------------------------------------------------
+Case 2: Shared resource block
+------------------------------------------------------------
+Link: cue00 -> mbs
+Resource block: 0
+Received signal: -58.5000 dBm
+Noise including noise figure: -116.4000 dBm
+Corrected SINR: -0.0000 dB
+Reference SINR: -0.0000 dB
+Difference: 0.0000 dB
+
+Link: due00 -> due01
+Resource block: 0
+Received signal: -79.0000 dBm
+Noise including noise figure: -97.5000 dBm
+Corrected SINR: -0.0609 dB
+Reference SINR: -0.0609 dB
+Difference: 0.0000 dB
+
+Radio model diagnostic completed.
+
+Diagnostic exit code: 0

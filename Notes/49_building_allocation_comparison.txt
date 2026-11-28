@@ -1,0 +1,22 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Building Allocation Comparison
+Single topology: seed 42
+All rates are ideal Shannon rates in Mbit/s.
+
+Case           D2D   New CUE   CUE outage     CUE rate    D2D rate   Total rate
+                      outages       (%)
+-------------------------------------------------------------------------------------
+CellularOnly     0         0        25.00    12.083901    0.000000    12.083901
+RandomReuse      8         1        50.00     4.469521   13.669979    18.139500
+GreedyReuse      8         0        25.00     1.165754   22.173302    23.339057
+
+The pre-existing cellular outage remains included.
+Random: fixed D2D power of 10 dBm.
+Greedy: D2D power selected from 0, 5, 10, 15, 20 dBm.
+Protection means meeting the configured SINR threshold.
+No claim of global optimality or statistical significance.
+Comparison saved to: /home/dministrator/D2D_Sionna_Project/Results/building_allocation_comparison.csv
+
+Comparison exit code: 0
