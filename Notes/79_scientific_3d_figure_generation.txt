@@ -1,5 +1,4 @@
 Computing CUE01 -> BS paths with Sionna RT...
-Saved: /home/dministrator/D2D_Sionna_Project/Figures/sionna_scientific_cue01_paths.png
 Saved: /home/dministrator/D2D_Sionna_Project/Figures/sionna_scientific_cue01_paths.pdf
 Valid paths plotted: 5
 Path coordinates and metrics saved to Results.

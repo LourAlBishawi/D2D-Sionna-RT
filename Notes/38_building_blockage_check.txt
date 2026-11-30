@@ -1,9 +1,0 @@
-Path-validity shape: (9, 12, 1)
-Traceback (most recent call last):
-  File "/home/dministrator/D2D_Sionna_Project/Code/check_building_blockage.py", line 206, in <module>
-    main()
-  File "/home/dministrator/D2D_Sionna_Project/Code/check_building_blockage.py", line 127, in main
-    raise RuntimeError("Unexpected path-validity dimensions.")
-RuntimeError: Unexpected path-validity dimensions.
-
-Blockage check exit code: 1

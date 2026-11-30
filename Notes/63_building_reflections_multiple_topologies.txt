@@ -1,0 +1,58 @@
+========== MULTIPLE-TOPOLOGY REFLECTION ANALYSIS ==========
+
+Simulation:
+Sionna RT specular-reflection path search.
+
+Topology Seeds:
+43, 44, 45, 46, 47
+
+Samples:
+100,000 samples per source.
+
+Checked Links:
+108 per topology.
+
+Results Summary:
+Seed 43:
+Blocked links with indirect paths: 3
+Links with no path found: 51
+
+Seed 44:
+Blocked links with indirect paths: 9
+Links with no path found: 46
+
+Seed 45:
+Blocked links with indirect paths: 4
+Links with no path found: 52
+
+Seed 46:
+Blocked links with indirect paths: 16
+Links with no path found: 37
+
+Seed 47:
+Blocked links with indirect paths: 13
+Links with no path found: 38
+
+Aggregate Results:
+Total checked links: 540
+Blocked links with indirect paths: 45
+Links with no path found: 224
+
+Output Files:
+Results/building_reflection_paths_seed_43.npz
+Results/building_reflection_summary_seed_43.csv
+Results/building_reflection_paths_seed_44.npz
+Results/building_reflection_summary_seed_44.csv
+Results/building_reflection_paths_seed_45.npz
+Results/building_reflection_summary_seed_45.csv
+Results/building_reflection_paths_seed_46.npz
+Results/building_reflection_summary_seed_46.csv
+Results/building_reflection_paths_seed_47.npz
+Results/building_reflection_summary_seed_47.csv
+
+Limitations:
+Path-search convergence has not been established.
+Failure to discover a path does not prove physical disconnection.
+
+Execution:
+All five reflection runs completed successfully.

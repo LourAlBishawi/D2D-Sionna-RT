@@ -1,8 +1,0 @@
-Checked devices: 21
-Checked buildings: 3
-All devices are outside the building footprints.
-Common device height: 1.5 m
-Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_layout_seed_42.pdf
-Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_layout_seed_42.png
-
-Layout check exit code: 0

@@ -1,7 +1,0 @@
-Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_allocation_comparison.pdf
-Figure saved to: /home/dministrator/D2D_Sionna_Project/Figures/building_allocation_comparison.png
-Source: Results/building_allocation_comparison.csv
-Single-topology comparison; no confidence intervals.
-Figure generation completed.
-
-Plot exit code: 0

@@ -1,52 +1,29 @@
+========== THRESHOLD ALLOCATION DECISIONS ==========
 
-Cellular threshold: 0.0 dB
-Link             Admitted   RB   Power(dBm)
---------------------------------------------
-due00:due01       True        2         10.0
-due02:due03       True        1         10.0
-due04:due05       True        0         10.0
-due06:due07       True        0         10.0
-due08:due09       True        3         10.0
-due10:due11       True        3         10.0
-due12:due13       True        3         10.0
-due14:due15       True        1         10.0
-Minimum protected cellular SINR: 6.078941 dB
+Topology:
+Single topology, random seed 42.
 
-Cellular threshold: 3.0 dB
-Link             Admitted   RB   Power(dBm)
---------------------------------------------
-due00:due01       True        2         10.0
-due02:due03       True        1         10.0
-due04:due05       True        0         10.0
-due06:due07       True        0         10.0
-due08:due09       True        3         10.0
-due10:due11       True        3         10.0
-due12:due13       True        3         10.0
-due14:due15       True        1         10.0
-Minimum protected cellular SINR: 6.078941 dB
+D2D Power:
+Fixed at 10 dBm.
 
-Cellular threshold: 6.0 dB
-Link             Admitted   RB   Power(dBm)
---------------------------------------------
-due00:due01       True        2         10.0
-due02:due03       True        1         10.0
-due04:due05       True        0         10.0
-due06:due07       True        0         10.0
-due08:due09       True        3         10.0
-due10:due11       True        3         10.0
-due12:due13       True        3         10.0
-due14:due15       True        1         10.0
-Minimum protected cellular SINR: 6.078941 dB
+Cellular SINR Thresholds:
+0, 3, 6, 10 dB.
 
-Cellular threshold: 10.0 dB
-Link             Admitted   RB   Power(dBm)
---------------------------------------------
-due00:due01       True        2         10.0
-due02:due03       True        0         10.0
-due04:due05       True        0         10.0
-due06:due07       True        0         10.0
-due08:due09       True        2         10.0
-due10:due11       True        1         10.0
-due12:due13       True        3         10.0
-due14:due15       True        3         10.0
-Minimum protected cellular SINR: 14.836224 dB
+D2D Admission:
+8 / 8 pairs admitted at every threshold.
+
+Protected Cellular Links:
+3
+
+Minimum Protected Cellular SINR:
+0 dB threshold: 6.078941 dB
+3 dB threshold: 6.078941 dB
+6 dB threshold: 6.078941 dB
+10 dB threshold: 14.836224 dB
+
+Validation:
+All protection checks passed.
+
+Results:
+Results/building_threshold_links.csv
+Results/building_threshold_summary.csv

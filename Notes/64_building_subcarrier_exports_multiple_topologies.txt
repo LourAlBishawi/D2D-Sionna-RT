@@ -1,0 +1,48 @@
+========== MULTIPLE-TOPOLOGY SUBCARRIER EXPORTS ==========
+
+Simulation:
+Building-scene subcarrier channel export.
+
+Topology Seeds:
+43, 44, 45, 46, 47
+
+Export Configuration:
+Transmit-receiver links: 108 per topology
+Resource blocks: 4
+Subcarriers per resource block: 12
+Exported rows: 5,184 per topology
+Frequency offsets: -352,500 to +352,500 Hz
+
+Results Summary:
+Seed 43:
+Links with no discovered path: 51
+
+Seed 44:
+Links with no discovered path: 46
+
+Seed 45:
+Links with no discovered path: 52
+
+Seed 46:
+Links with no discovered path: 37
+
+Seed 47:
+Links with no discovered path: 38
+
+Aggregate:
+Total exported rows: 25,920
+Total checked links: 540
+Total links with no discovered path across runs: 224
+
+Output Files:
+Results/building_subcarrier_gains_seed_43.csv
+Results/building_subcarrier_gains_seed_44.csv
+Results/building_subcarrier_gains_seed_45.csv
+Results/building_subcarrier_gains_seed_46.csv
+Results/building_subcarrier_gains_seed_47.csv
+
+Execution:
+All five subcarrier exports completed successfully.
+
+Note:
+Failure to discover a propagation path does not prove physical disconnection.

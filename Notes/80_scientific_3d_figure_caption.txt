@@ -29,7 +29,6 @@ links. The paths are computed by Sionna RT and plotted using
 Matplotlib.
 
 Figure files:
-Figures/sionna_scientific_cue01_paths.png
 Figures/sionna_scientific_cue01_paths.pdf
 
 Path data:
